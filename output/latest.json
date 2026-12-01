@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 06:45",
+  "updated_label": "Today 09:01",
   "merchants": [
     {
       "id": "public_gold",
@@ -46,65 +46,65 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
-        "Gold Bar 0.2G V2.0": {
-          "sell": 145.0,
-          "buy": 96.0,
-          "spread": 49.0
-        },
-        "5 Dirham Series": {
-          "sell": 149.0,
-          "buy": 103.0,
-          "spread": 46.0
-        },
-        "Gold Bar 0.5G Edisi Istimewa": {
-          "sell": 293.0,
-          "buy": 240.0,
-          "spread": 53.0
-        },
-        "Gold Bar Custom Konvokesyen Upsi 2026": {
-          "sell": 552.0,
-          "buy": 480.0,
-          "spread": 72.0
-        },
         "Gold Bar 1G V2.0": {
-          "sell": 537.0,
-          "buy": 480.0,
-          "spread": 57.0
+          "sell": 532.0,
+          "buy": 476.0,
+          "spread": 56.0
         },
-        "Gold Bar 250G": {
-          "sell": 128647.0,
-          "buy": 119998.0,
-          "spread": 8649.0
+        "Gold Bar 500G": {
+          "sell": 254995.0,
+          "buy": 237937.0,
+          "spread": 17058.0
         },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
-        },
-        "Gold Bar 1G Edisi Istimewa": {
-          "sell": 552.0,
-          "buy": 480.0,
-          "spread": 72.0
+        "Gold Bar 0.5G V2.0": {
+          "sell": 291.0,
+          "buy": 238.0,
+          "spread": 53.0
         },
         "10 Dirham Series": {
           "sell": 279.0,
           "buy": 220.0,
           "spread": 59.0
         },
-        "Gold Bar 0.5G V2.0": {
-          "sell": 293.0,
-          "buy": 240.0,
+        "5 Dirham Series": {
+          "sell": 149.0,
+          "buy": 103.0,
+          "spread": 46.0
+        },
+        "Gold Bar Custom Konvokesyen Upsi 2026": {
+          "sell": 547.0,
+          "buy": 476.0,
+          "spread": 71.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "Gold Bar 250G": {
+          "sell": 127545.0,
+          "buy": 118968.0,
+          "spread": 8577.0
+        },
+        "Gold Bar 1G Edisi Istimewa": {
+          "sell": 547.0,
+          "buy": 476.0,
+          "spread": 71.0
+        },
+        "Gold Bar 0.2G V2.0": {
+          "sell": 144.0,
+          "buy": 95.0,
+          "spread": 49.0
+        },
+        "Gold Bar 0.5G Edisi Istimewa": {
+          "sell": 291.0,
+          "buy": 238.0,
           "spread": 53.0
         },
-        "Gold Bar 500G": {
-          "sell": 257200.0,
-          "buy": 239996.0,
-          "spread": 17204.0
-        },
         "Gold Bar 1G Hari Kebangsaan 2026": {
-          "sell": 542.0,
-          "buy": 480.0,
-          "spread": 62.0
+          "sell": 537.0,
+          "buy": 476.0,
+          "spread": 61.0
         }
       }
     },
@@ -129,22 +129,6 @@
         }
       },
       "last_updated": "30/11/2026 14:05"
-    },
-    {
-      "id": "maa_gold",
-      "name": "MAA Gold",
-      "items": {
-        "999": {
-          "sell": 519.0,
-          "buy": 463.0,
-          "spread": 56.0
-        },
-        "916": {
-          "sell": 477.0,
-          "buy": 416.0,
-          "spread": 61.0
-        }
-      }
     },
     {
       "id": "easigold",
@@ -174,34 +158,34 @@
       "name": "World Gold",
       "items": {
         "999": {
-          "sell": 483.91,
-          "buy": 483.91,
+          "sell": 481.93,
+          "buy": 481.93,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 3653.2,
-          "buy": 3653.2,
+          "sell": 3635.6,
+          "buy": 3635.6,
           "spread": 0.0
         }
       },
-      "last_updated": "30 Nov 26 22:45"
+      "last_updated": "01 Dec 26 01:00"
     },
     {
       "id": "world_silver",
       "name": "World Silver",
       "items": {
         "Silver": {
-          "sell": 5.72,
-          "buy": 5.72,
+          "sell": 5.71,
+          "buy": 5.71,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 43.18,
-          "buy": 43.18,
+          "sell": 43.11,
+          "buy": 43.11,
           "spread": 0.0
         }
       },
-      "last_updated": "30 Nov 26 22:45"
+      "last_updated": "01 Dec 26 01:00"
     },
     {
       "id": "pbb",
@@ -213,7 +197,7 @@
           "spread": 19.07
         }
       },
-      "last_updated": "01 December 2026 06:30 AM"
+      "last_updated": "01 December 2026 08:30 AM"
     },
     {
       "id": "rhb",
