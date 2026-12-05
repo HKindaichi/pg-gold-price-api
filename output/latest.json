@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 05:37",
+  "updated_label": "Today 07:50",
   "merchants": [
     {
       "id": "public_gold",
@@ -34,39 +34,9 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
-        "Gold Bar 0.5G V2.0": {
-          "sell": 309.0,
-          "buy": 255.0,
-          "spread": 54.0
-        },
-        "Gold Bar Custom Konvokesyen Upsi 2026": {
-          "sell": 584.0,
-          "buy": 510.0,
-          "spread": 74.0
-        },
         "10 Dirham Series": {
           "sell": 279.0,
           "buy": 220.0,
-          "spread": 59.0
-        },
-        "Gold Bar 1G Edisi Istimewa": {
-          "sell": 584.0,
-          "buy": 510.0,
-          "spread": 74.0
-        },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
-        },
-        "5 Dirham Series": {
-          "sell": 149.0,
-          "buy": 103.0,
-          "spread": 46.0
-        },
-        "Gold Bar 1G V2.0": {
-          "sell": 569.0,
-          "buy": 510.0,
           "spread": 59.0
         },
         "Gold Bar 0.2G V2.0": {
@@ -79,15 +49,45 @@
           "buy": 254698.0,
           "spread": 18243.0
         },
-        "Gold Bar 0.5G Edisi Istimewa": {
-          "sell": 309.0,
-          "buy": 255.0,
-          "spread": 54.0
-        },
         "Gold Bar 1G Hari Kebangsaan 2026": {
           "sell": 574.0,
           "buy": 510.0,
           "spread": 64.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "Gold Bar 0.5G V2.0": {
+          "sell": 309.0,
+          "buy": 255.0,
+          "spread": 54.0
+        },
+        "Gold Bar Custom Konvokesyen Upsi 2026": {
+          "sell": 584.0,
+          "buy": 510.0,
+          "spread": 74.0
+        },
+        "Gold Bar 1G V2.0": {
+          "sell": 569.0,
+          "buy": 510.0,
+          "spread": 59.0
+        },
+        "Gold Bar 1G Edisi Istimewa": {
+          "sell": 584.0,
+          "buy": 510.0,
+          "spread": 74.0
+        },
+        "5 Dirham Series": {
+          "sell": 149.0,
+          "buy": 103.0,
+          "spread": 46.0
+        },
+        "Gold Bar 0.5G Edisi Istimewa": {
+          "sell": 309.0,
+          "buy": 255.0,
+          "spread": 54.0
         },
         "Gold Bar 250G": {
           "sell": 136518.0,
@@ -172,7 +172,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "05 Dec 26 21:37"
+      "last_updated": "05 Dec 26 23:50"
     },
     {
       "id": "world_silver",
@@ -189,7 +189,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "05 Dec 26 21:37"
+      "last_updated": "05 Dec 26 23:50"
     },
     {
       "id": "mygold_i",
