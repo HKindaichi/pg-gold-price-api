@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 03:26",
+  "updated_label": "Today 07:55",
   "merchants": [
     {
       "id": "public_gold",
@@ -34,65 +34,65 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
-        "Gold Bar 500G": {
-          "sell": 272941.0,
-          "buy": 254698.0,
-          "spread": 18243.0
-        },
-        "Gold Bar 1G V2.0": {
-          "sell": 569.0,
-          "buy": 510.0,
-          "spread": 59.0
-        },
-        "5 Dirham Series": {
-          "sell": 149.0,
-          "buy": 103.0,
-          "spread": 46.0
-        },
-        "Gold Bar 1G Hari Kebangsaan 2026": {
-          "sell": 574.0,
-          "buy": 510.0,
-          "spread": 64.0
-        },
-        "Gold Bar 250G": {
-          "sell": 136518.0,
-          "buy": 127349.0,
-          "spread": 9169.0
-        },
-        "Gold Bar 0.5G Edisi Istimewa": {
-          "sell": 309.0,
-          "buy": 255.0,
-          "spread": 54.0
-        },
-        "Gold Bar Custom Konvokesyen Upsi 2026": {
-          "sell": 584.0,
-          "buy": 510.0,
-          "spread": 74.0
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
         },
         "Gold Bar 1G Edisi Istimewa": {
           "sell": 584.0,
           "buy": 510.0,
           "spread": 74.0
         },
-        "10 Dirham Series": {
-          "sell": 279.0,
-          "buy": 220.0,
+        "Gold Bar 0.5G V2.0": {
+          "sell": 309.0,
+          "buy": 255.0,
+          "spread": 54.0
+        },
+        "Gold Bar 1G Hari Kebangsaan 2026": {
+          "sell": 574.0,
+          "buy": 510.0,
+          "spread": 64.0
+        },
+        "Gold Bar 1G V2.0": {
+          "sell": 569.0,
+          "buy": 510.0,
           "spread": 59.0
+        },
+        "Gold Bar 0.5G Edisi Istimewa": {
+          "sell": 309.0,
+          "buy": 255.0,
+          "spread": 54.0
         },
         "Gold Bar 0.2G V2.0": {
           "sell": 152.0,
           "buy": 102.0,
           "spread": 50.0
         },
-        "Gold Bar 0.5G V2.0": {
-          "sell": 309.0,
-          "buy": 255.0,
-          "spread": 54.0
+        "Gold Bar 500G": {
+          "sell": 272972.0,
+          "buy": 254727.0,
+          "spread": 18245.0
         },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
+        "10 Dirham Series": {
+          "sell": 279.0,
+          "buy": 220.0,
+          "spread": 59.0
+        },
+        "Gold Bar Custom Konvokesyen Upsi 2026": {
+          "sell": 584.0,
+          "buy": 510.0,
+          "spread": 74.0
+        },
+        "5 Dirham Series": {
+          "sell": 149.0,
+          "buy": 103.0,
+          "spread": 46.0
+        },
+        "Gold Bar 250G": {
+          "sell": 136534.0,
+          "buy": 127364.0,
+          "spread": 9170.0
         }
       }
     },
@@ -174,34 +174,34 @@
       "name": "World Gold",
       "items": {
         "999": {
-          "sell": 509.17,
-          "buy": 509.17,
+          "sell": 515.64,
+          "buy": 515.64,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 3783.3,
-          "buy": 3783.3,
+          "sell": 3831.4,
+          "buy": 3831.4,
           "spread": 0.0
         }
       },
-      "last_updated": "06 Dec 26 19:25"
+      "last_updated": "06 Dec 26 23:55"
     },
     {
       "id": "world_silver",
       "name": "World Silver",
       "items": {
         "Silver": {
-          "sell": 6.21,
-          "buy": 6.21,
+          "sell": 6.31,
+          "buy": 6.31,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 46.12,
-          "buy": 46.12,
+          "sell": 46.92,
+          "buy": 46.92,
           "spread": 0.0
         }
       },
-      "last_updated": "06 Dec 26 19:25"
+      "last_updated": "06 Dec 26 23:55"
     },
     {
       "id": "mygold_i",
@@ -224,7 +224,7 @@
           "spread": 19.2
         }
       },
-      "last_updated": "07 December 2026 12:05 AM"
+      "last_updated": "07 December 2026 07:30 AM"
     },
     {
       "id": "rhb",
