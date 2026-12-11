@@ -1,100 +1,100 @@
 {
-  "updated_label": "Today 20:58",
+  "updated_label": "Today 09:44",
   "merchants": [
     {
       "id": "public_gold",
       "name": "Public Gold",
       "items": {
         "999": {
-          "sell": 544,
-          "buy": 495,
-          "spread": 49
+          "sell": 530,
+          "buy": 482,
+          "spread": 48
         },
         "916": {
-          "sell": 517,
-          "buy": 449,
-          "spread": 68
+          "sell": 504,
+          "buy": 438,
+          "spread": 66
         }
       },
-      "last_updated": "10-Dec-2026"
+      "last_updated": "11-Dec-2026"
     },
     {
       "id": "miga_i",
       "name": "MIGA-i",
       "items": {
         "999": {
-          "sell": 523.21,
-          "buy": 492.34,
-          "spread": 30.87
+          "sell": 514.37,
+          "buy": 481.99,
+          "spread": 32.38
         }
       },
-      "last_updated": "10 Dec 2026 09:15:48"
+      "last_updated": "11 Dec 2026 09:22:50"
     },
     {
       "id": "cimb_e_gia",
       "name": "CIMB e-GIA",
       "items": {
         "999": {
-          "sell": 531.7,
-          "buy": 471.7,
-          "spread": 60.0
+          "sell": 495.8,
+          "buy": 486.4,
+          "spread": 9.4
         }
       },
-      "last_updated": "5:10 pm, 10 Dec 2026, Thursday"
+      "last_updated": "9:10 am, 11 Dec 2026, Friday"
     },
     {
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
-        "Gold Bar Custom Konvokesyen Upsi 2026": {
-          "sell": 573.0,
-          "buy": 500.0,
-          "spread": 73.0
-        },
-        "Gold Bar 1G Edisi Kenduri": {
-          "sell": 549.0,
-          "buy": 487.0,
-          "spread": 62.0
-        },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
+        "5 Dirham Series": {
+          "sell": 149.0,
+          "buy": 103.0,
+          "spread": 46.0
         },
         "Gold Bar 0.5G Edisi Kenduri": {
           "sell": 309.0,
           "buy": 257.0,
           "spread": 52.0
         },
-        "Gold Bar 0.2G Edisi Kenduri": {
-          "sell": 159.0,
-          "buy": 119.0,
-          "spread": 40.0
-        },
         "10 Dirham Series": {
           "sell": 279.0,
           "buy": 220.0,
           "spread": 59.0
         },
-        "5 Dirham Series": {
-          "sell": 149.0,
-          "buy": 103.0,
-          "spread": 46.0
+        "Gold Bar 0.2G Edisi Kenduri": {
+          "sell": 159.0,
+          "buy": 119.0,
+          "spread": 40.0
+        },
+        "Gold Bar 250G": {
+          "sell": 130728.0,
+          "buy": 121941.0,
+          "spread": 8787.0
         },
         "Gold Bar Edisi Kenduri Mercedes": {
           "sell": 999.0,
           "buy": 836.0,
           "spread": 163.0
         },
-        "Gold Bar 250G": {
-          "sell": 134011.0,
-          "buy": 125007.0,
-          "spread": 9004.0
-        },
         "Gold Bar 500G": {
-          "sell": 267927.0,
-          "buy": 250015.0,
-          "spread": 17912.0
+          "sell": 261360.0,
+          "buy": 243881.0,
+          "spread": 17479.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "Gold Bar 1G Edisi Kenduri": {
+          "sell": 549.0,
+          "buy": 487.0,
+          "spread": 62.0
+        },
+        "Gold Bar Custom Konvokesyen Upsi 2026": {
+          "sell": 560.0,
+          "buy": 488.0,
+          "spread": 72.0
         }
       }
     },
@@ -103,22 +103,22 @@
       "name": "UOB",
       "items": {
         "Gold Savings Account (1 Gm)": {
-          "sell": 506.1,
-          "buy": 499.6,
+          "sell": 495.4,
+          "buy": 488.9,
           "spread": 6.5
         },
         "999": {
-          "sell": 506.1,
-          "buy": 499.6,
+          "sell": 495.4,
+          "buy": 488.9,
           "spread": 6.5
         },
         "Premier Gold Account (1 Kilo)": {
-          "sell": 505800.0,
-          "buy": 500000.0,
+          "sell": 495200.0,
+          "buy": 489400.0,
           "spread": 5800.0
         }
       },
-      "last_updated": "10/12/2026 11:08"
+      "last_updated": "11/12/2026 09:18"
     },
     {
       "id": "maa_gold",
@@ -141,9 +141,9 @@
       "name": "EasiGold",
       "items": {
         "999": {
-          "sell": 505.787,
-          "buy": 501.664,
-          "spread": 4.12
+          "sell": 497.154,
+          "buy": 493.116,
+          "spread": 4.04
         }
       }
     },
@@ -152,71 +152,71 @@
       "name": "Maybank Silver",
       "items": {
         "Silver": {
-          "sell": 6.3,
-          "buy": 5.8,
-          "spread": 0.5
+          "sell": 5.98,
+          "buy": 5.5,
+          "spread": 0.48
         }
       },
-      "last_updated": "10 Dec 2026 06:00 PM"
+      "last_updated": "11 Dec 2026 09:34 AM"
     },
     {
       "id": "world_gold",
       "name": "World Gold",
       "items": {
         "999": {
-          "sell": 506.72,
-          "buy": 506.72,
+          "sell": 494.4,
+          "buy": 494.4,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 3802.8,
-          "buy": 3802.8,
+          "sell": 3693.0,
+          "buy": 3693.0,
           "spread": 0.0
         }
       },
-      "last_updated": "10 Dec 26 12:58"
+      "last_updated": "11 Dec 26 01:44"
     },
     {
       "id": "world_silver",
       "name": "World Silver",
       "items": {
         "Silver": {
-          "sell": 6.09,
-          "buy": 6.09,
+          "sell": 5.77,
+          "buy": 5.77,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 45.72,
-          "buy": 45.72,
+          "sell": 43.08,
+          "buy": 43.08,
           "spread": 0.0
         }
       },
-      "last_updated": "10 Dec 26 12:58"
+      "last_updated": "11 Dec 26 01:44"
     },
     {
       "id": "pbb",
       "name": "PBB",
       "items": {
         "999": {
-          "sell": 514.14,
-          "buy": 494.49,
-          "spread": 19.65
+          "sell": 502.42,
+          "buy": 483.18,
+          "spread": 19.24
         }
       },
-      "last_updated": "10 December 2026 08:30 PM"
+      "last_updated": "11 December 2026 09:30 AM"
     },
     {
       "id": "rhb",
       "name": "RHB",
       "items": {
         "999": {
-          "sell": 516.7854,
-          "buy": 487.0168,
-          "spread": 29.77
+          "sell": 505.3396,
+          "buy": 475.9435,
+          "spread": 29.4
         },
         "Silver": {
-          "sell": 6.4297,
-          "buy": 5.7751,
+          "sell": 6.0677,
+          "buy": 5.4164,
           "spread": 0.65
         }
       }
