@@ -1,19 +1,19 @@
 {
-  "updated_label": "Today 01:34",
+  "updated_label": "Today 03:06",
   "merchants": [
     {
       "id": "public_gold",
       "name": "Public Gold",
       "items": {
         "999": {
-          "sell": 529,
-          "buy": 481,
-          "spread": 48
+          "sell": 534,
+          "buy": 485,
+          "spread": 49
         },
         "916": {
-          "sell": 503,
-          "buy": 437,
-          "spread": 66
+          "sell": 508,
+          "buy": 441,
+          "spread": 67
         }
       },
       "last_updated": "19-Dec-2026"
@@ -46,20 +46,30 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
+        "Gold Bar 1G Edisi Istimewa": {
+          "sell": 563.0,
+          "buy": 490.0,
+          "spread": 73.0
+        },
+        "Gold Bar 250G": {
+          "sell": 131372.0,
+          "buy": 122543.0,
+          "spread": 8829.0
+        },
         "Gold Bar 0.2G Edisi Kenduri": {
           "sell": 159.0,
           "buy": 119.0,
           "spread": 40.0
         },
-        "10 Dirham Series": {
-          "sell": 279.0,
-          "buy": 220.0,
-          "spread": 59.0
+        "Gold Bar 0.5G Edisi Kenduri": {
+          "sell": 299.0,
+          "buy": 257.0,
+          "spread": 42.0
         },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
+        "Gold Bar Edisi Kenduri Mercedes": {
+          "sell": 999.0,
+          "buy": 836.0,
+          "spread": 163.0
         },
         "5 Dirham Series": {
           "sell": 149.0,
@@ -67,34 +77,24 @@
           "spread": 46.0
         },
         "Gold Bar 1G Edisi Kenduri": {
-          "sell": 559.0,
+          "sell": 549.0,
           "buy": 487.0,
-          "spread": 72.0
+          "spread": 62.0
         },
-        "Gold Bar 0.5G Edisi Kenduri": {
-          "sell": 299.0,
-          "buy": 257.0,
-          "spread": 42.0
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "10 Dirham Series": {
+          "sell": 279.0,
+          "buy": 220.0,
+          "spread": 59.0
         },
         "Gold Bar 500G": {
-          "sell": 262017.0,
-          "buy": 244495.0,
-          "spread": 17522.0
-        },
-        "Gold Bar 250G": {
-          "sell": 131056.0,
-          "buy": 122248.0,
-          "spread": 8808.0
-        },
-        "Gold Bar Edisi Kenduri Mercedes": {
-          "sell": 999.0,
-          "buy": 836.0,
-          "spread": 163.0
-        },
-        "Gold Bar 1G Edisi Istimewa": {
-          "sell": 561.0,
-          "buy": 489.0,
-          "spread": 72.0
+          "sell": 262648.0,
+          "buy": 245084.0,
+          "spread": 17564.0
         }
       }
     },
@@ -164,34 +164,34 @@
       "name": "World Gold",
       "items": {
         "999": {
-          "sell": 492.48,
-          "buy": 492.48,
+          "sell": 493.74,
+          "buy": 493.74,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 3662.8,
-          "buy": 3662.8,
+          "sell": 3672.2,
+          "buy": 3672.2,
           "spread": 0.0
         }
       },
-      "last_updated": "18 Dec 26 17:33"
+      "last_updated": "18 Dec 26 19:05"
     },
     {
       "id": "world_silver",
       "name": "World Silver",
       "items": {
         "Silver": {
-          "sell": 5.77,
-          "buy": 5.77,
+          "sell": 5.79,
+          "buy": 5.79,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 42.9,
-          "buy": 42.9,
+          "sell": 43.07,
+          "buy": 43.07,
           "spread": 0.0
         }
       },
-      "last_updated": "18 Dec 26 17:33"
+      "last_updated": "18 Dec 26 19:05"
     },
     {
       "id": "rhb",
