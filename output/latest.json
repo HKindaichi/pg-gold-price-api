@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 12:39",
+  "updated_label": "Today 16:30",
   "merchants": [
     {
       "id": "miga_i",
@@ -29,10 +29,30 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
+        "Gold Bar 250G": {
+          "sell": 130129.0,
+          "buy": 121382.0,
+          "spread": 8747.0
+        },
+        "Gold Bar 0.5G Edisi Kenduri": {
+          "sell": 309.0,
+          "buy": 257.0,
+          "spread": 52.0
+        },
         "Gold Bar 1G Edisi Kenduri": {
           "sell": 559.0,
           "buy": 487.0,
           "spread": 72.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "Gold Bar Edisi Kenduri Mercedes": {
+          "sell": 999.0,
+          "buy": 836.0,
+          "spread": 163.0
         },
         "Gold Bar 0.2G Edisi Kenduri": {
           "sell": 159.0,
@@ -44,40 +64,20 @@
           "buy": 243.0,
           "spread": 41.0
         },
-        "Gold Bar 500G": {
-          "sell": 260162.0,
-          "buy": 242762.0,
-          "spread": 17400.0
-        },
-        "Gold Bar Edisi Kenduri Mercedes": {
-          "sell": 999.0,
-          "buy": 836.0,
-          "spread": 163.0
-        },
-        "Gold Bar 250G": {
-          "sell": 130129.0,
-          "buy": 121382.0,
-          "spread": 8747.0
-        },
         "5 Dirham Series": {
           "sell": 149.0,
           "buy": 103.0,
           "spread": 46.0
         },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
-        },
-        "Gold Bar 0.5G Edisi Kenduri": {
-          "sell": 309.0,
-          "buy": 257.0,
-          "spread": 52.0
-        },
         "10 Dirham Series": {
           "sell": 279.0,
           "buy": 220.0,
           "spread": 59.0
+        },
+        "Gold Bar 500G": {
+          "sell": 260162.0,
+          "buy": 242762.0,
+          "spread": 17400.0
         }
       }
     },
@@ -124,7 +124,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "25 Dec 26 04:38"
+      "last_updated": "25 Dec 26 08:29"
     },
     {
       "id": "world_silver",
@@ -141,7 +141,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "25 Dec 26 04:38"
+      "last_updated": "25 Dec 26 08:29"
     },
     {
       "id": "rhb",
