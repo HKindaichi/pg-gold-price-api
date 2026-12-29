@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 00:52",
+  "updated_label": "Today 06:31",
   "merchants": [
     {
       "id": "miga_i",
@@ -34,40 +34,15 @@
           "buy": 257.0,
           "spread": 42.0
         },
-        "Gold Bar 0.5G Edisi Tahun Baru 2027": {
-          "sell": 277.0,
-          "buy": 236.0,
-          "spread": 41.0
-        },
-        "Gold Bar Edisi Kenduri Mercedes": {
-          "sell": 999.0,
-          "buy": 836.0,
-          "spread": 163.0
-        },
         "5 Dirham Series": {
           "sell": 149.0,
           "buy": 103.0,
           "spread": 46.0
         },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
-        },
-        "Gold Bar 250G": {
-          "sell": 126705.0,
-          "buy": 118184.0,
-          "spread": 8521.0
-        },
         "Gold Bar 500G": {
-          "sell": 253315.0,
-          "buy": 236367.0,
-          "spread": 16948.0
-        },
-        "10 Dirham Series": {
-          "sell": 279.0,
-          "buy": 220.0,
-          "spread": 59.0
+          "sell": 253272.0,
+          "buy": 236327.0,
+          "spread": 16945.0
         },
         "Gold Bar 1G Edisi Kenduri": {
           "sell": 549.0,
@@ -78,6 +53,31 @@
           "sell": 159.0,
           "buy": 119.0,
           "spread": 40.0
+        },
+        "Gold Bar Edisi Kenduri Mercedes": {
+          "sell": 999.0,
+          "buy": 836.0,
+          "spread": 163.0
+        },
+        "Gold Bar 0.5G Edisi Tahun Baru 2027": {
+          "sell": 277.0,
+          "buy": 236.0,
+          "spread": 41.0
+        },
+        "10 Dirham Series": {
+          "sell": 279.0,
+          "buy": 220.0,
+          "spread": 59.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "Gold Bar 250G": {
+          "sell": 126684.0,
+          "buy": 118164.0,
+          "spread": 8520.0
         }
       }
     },
@@ -114,34 +114,34 @@
       "name": "World Gold",
       "items": {
         "999": {
-          "sell": 477.33,
-          "buy": 477.33,
+          "sell": 475.29,
+          "buy": 475.29,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 3571.5,
-          "buy": 3571.5,
+          "sell": 3556.2,
+          "buy": 3556.2,
           "spread": 0.0
         }
       },
-      "last_updated": "29 Dec 26 16:51"
+      "last_updated": "29 Dec 26 22:30"
     },
     {
       "id": "world_silver",
       "name": "World Silver",
       "items": {
         "Silver": {
-          "sell": 5.57,
-          "buy": 5.57,
+          "sell": 5.53,
+          "buy": 5.53,
           "spread": 0.0
         },
         "USD/oz": {
-          "sell": 41.66,
-          "buy": 41.66,
+          "sell": 41.4,
+          "buy": 41.4,
           "spread": 0.0
         }
       },
-      "last_updated": "29 Dec 26 16:51"
+      "last_updated": "29 Dec 26 22:30"
     },
     {
       "id": "rhb",
