@@ -1,5 +1,5 @@
 {
-  "updated_label": "Today 17:53",
+  "updated_label": "Today 21:01",
   "merchants": [
     {
       "id": "miga_i",
@@ -29,31 +29,6 @@
       "id": "kab_gold",
       "name": "KAB Gold",
       "items": {
-        "5 Dirham Series": {
-          "sell": 149.0,
-          "buy": 103.0,
-          "spread": 46.0
-        },
-        "Gold Bar 0.2G Edisi Kenduri": {
-          "sell": 159.0,
-          "buy": 119.0,
-          "spread": 40.0
-        },
-        "Gold Bar 0.5G Edisi Tahun Baru 2027": {
-          "sell": 281.0,
-          "buy": 240.0,
-          "spread": 41.0
-        },
-        "Gold Bar 0.2G Edisi The": {
-          "sell": 150.0,
-          "buy": 120.0,
-          "spread": 30.0
-        },
-        "Gold Bar 1G Edisi Kenduri": {
-          "sell": 549.0,
-          "buy": 487.0,
-          "spread": 62.0
-        },
         "Gold Bar 250G": {
           "sell": 128512.0,
           "buy": 119871.0,
@@ -69,6 +44,31 @@
           "buy": 220.0,
           "spread": 59.0
         },
+        "Gold Bar 1G Edisi Kenduri": {
+          "sell": 559.0,
+          "buy": 487.0,
+          "spread": 72.0
+        },
+        "Gold Bar 0.2G Edisi The": {
+          "sell": 150.0,
+          "buy": 120.0,
+          "spread": 30.0
+        },
+        "5 Dirham Series": {
+          "sell": 149.0,
+          "buy": 103.0,
+          "spread": 46.0
+        },
+        "Gold Bar 0.5G Edisi Tahun Baru 2027": {
+          "sell": 281.0,
+          "buy": 240.0,
+          "spread": 41.0
+        },
+        "Gold Bar 0.2G Edisi Kenduri": {
+          "sell": 159.0,
+          "buy": 119.0,
+          "spread": 40.0
+        },
         "Gold Bar Edisi Kenduri Mercedes": {
           "sell": 999.0,
           "buy": 836.0,
@@ -80,6 +80,18 @@
           "spread": 17186.0
         }
       }
+    },
+    {
+      "id": "biga_i",
+      "name": "BIGA-i",
+      "items": {
+        "999": {
+          "sell": 470.04,
+          "buy": 494.89,
+          "spread": -24.85
+        }
+      },
+      "last_updated": "31 December 2026; 9:00am"
     },
     {
       "id": "maa_gold",
@@ -124,7 +136,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "02 Jan 27 09:52"
+      "last_updated": "02 Jan 27 13:00"
     },
     {
       "id": "world_silver",
@@ -141,7 +153,7 @@
           "spread": 0.0
         }
       },
-      "last_updated": "02 Jan 27 09:52"
+      "last_updated": "02 Jan 27 13:00"
     },
     {
       "id": "rhb",
